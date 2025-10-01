@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<Description>This package hosts extension methods to make wiring up support for Snowflake databases simpler and easier. </Description>
+		<PackageTags>syrx;data access;orm;micro-orm;snowflake</PackageTags>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Syrx.Commanders.Databases.Connectors.Snowflake.Extensions\Syrx.Commanders.Databases.Connectors.Snowflake.Extensions.csproj" />
+		<ProjectReference Include="..\Syrx.Snowflake\Syrx.Snowflake.csproj" />
+	</ItemGroup>
+
+</Project>

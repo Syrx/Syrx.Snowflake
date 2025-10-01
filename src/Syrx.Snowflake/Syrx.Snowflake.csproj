@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<Description>This package provides Syrx support for Snowflake databases.</Description>
+		<PackageReleaseNotes>
+			Initial release for Snowflake support.
+			Updated to .NET8.0.
+			Try using the new Syrx.Snowflake.Extensions to simplify wiring up and configuration!
+		</PackageReleaseNotes>
+		<PackageTags>syrx;data access;orm;micro-orm;snowflake</PackageTags>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\..\.submodules\Syrx.Commanders.Databases\src\Syrx.Commanders.Databases\Syrx.Commanders.Databases.csproj" />
+		<ProjectReference Include="..\Syrx.Commanders.Databases.Connectors.Snowflake\Syrx.Commanders.Databases.Connectors.Snowflake.csproj" />
+	</ItemGroup>
+
+</Project>
