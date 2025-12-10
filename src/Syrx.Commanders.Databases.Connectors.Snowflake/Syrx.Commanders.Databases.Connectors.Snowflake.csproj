@@ -8,7 +8,7 @@
 		<PackageTags>syrx;data access;orm;micro-orm;snowflake</PackageTags>
 	</PropertyGroup>
 	<ItemGroup>
-		<PackageReference Include="Snowflake.Data" Version="4.8.0" />
+		<PackageReference Include="Snowflake.Data" Version="5.2.1" />
 	</ItemGroup>
 	<ItemGroup>
 	  <ProjectReference Include="..\..\.submodules\Syrx.Commanders.Databases\src\Syrx.Commanders.Databases.Connectors\Syrx.Commanders.Databases.Connectors.csproj" />
